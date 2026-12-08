@@ -23,6 +23,3 @@ No gene passes padj < 0.05 together with |log2FC| > 1.
 - Top hits may be multi-copy retrotransposon genes (unverified).
 - Test dataset: ~50-200k reads per sample, 2 replicates per group.
 - RAP1_IAA_30M has one replicate and was excluded from testing.
-
-## Reproduce
-(commands, R version, where to find software versions)
