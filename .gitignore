@@ -1,0 +1,6 @@
+work/
+.nextflow*
+*.bam
+*.bai
+*.rds
+.Rhistory
